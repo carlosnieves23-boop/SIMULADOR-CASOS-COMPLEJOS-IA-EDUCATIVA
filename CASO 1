@@ -1,0 +1,235 @@
+📄 ARCHIVO 1: README.md
+markdown# 🏥 Simulador Clínico de Enfermería - IA Educativa
+
+> Prompt avanzado para Claude que crea simulaciones clínicas interactivas para el desarrollo de competencias en toma de decisiones complejas en estudiantes de enfermería.
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Claude](https://img.shields.io/badge/Claude-Sonnet%204-blue)](https://www.anthropic.com/claude)
+[![Nursing Education](https://img.shields.io/badge/Education-Nursing-green)](https://github.com)
+
+---
+
+## 📋 Descripción
+
+Este proyecto proporciona un **prompt profesional optimizado** que transforma a Claude en un docente experto en simulación clínica para enfermería. Está diseñado específicamente para estudiantes de **segundo año de enfermería** que están en transición de conocimientos teóricos a aplicación clínica práctica.
+
+### 🎯 Características principales
+
+- ✅ **Simulaciones personalizadas** adaptadas al nivel del estudiante
+- ✅ **Complejidad progresiva** según el desempeño
+- ✅ **Retroalimentación en tiempo real** con consecuencias clínicas inmediatas
+- ✅ **Metodología socrática** que fomenta el pensamiento crítico
+- ✅ **Debriefing estructurado** basado en PEARLS y Advocacy-Inquiry
+- ✅ **Entorno seguro** donde los errores son oportunidades de aprendizaje
+- ✅ **Duración flexible**: 20-45 minutos por sesión
+
+---
+
+## 🚀 Inicio Rápido
+
+### Requisitos previos
+
+- Acceso a [Claude](https://claude.ai) (Claude Sonnet 4 o superior recomendado)
+- Conocimientos básicos de enfermería (nivel 2º año)
+
+### Cómo usar
+
+1. **Descarga el prompt**: Ve a [`prompt-simulador-clinico.md`](./prompt-simulador-clinico.md)
+2. **Copia todo el contenido** del archivo
+3. **Pega el prompt** en una nueva conversación con Claude
+4. **Configura los parámetros** (si tu interfaz lo permite):
+   - Temperature: 0.5
+   - Top P: 0.85
+   - Top K: 40
+5. **Inicia la simulación** diciendo: *"Estoy listo para comenzar"*
+
+---
+
+## 🎓 ¿Para quién es este proyecto?
+
+### Estudiantes de enfermería
+- Practicar toma de decisiones clínicas sin riesgo
+- Desarrollar pensamiento crítico
+- Prepararse para rotaciones clínicas
+- Mejorar confianza profesional
+
+### Docentes de enfermería
+- Complementar simulaciones presenciales
+- Ofrecer práctica adicional a estudiantes
+- Evaluar razonamiento clínico
+- Adaptar casos según objetivos de aprendizaje
+
+### Instituciones educativas
+- Herramienta escalable para múltiples estudiantes
+- Simulaciones disponibles 24/7
+- Reducción de costos de laboratorio
+- Documentación de aprendizaje
+
+---
+
+## 📚 Áreas de práctica incluidas
+
+El simulador puede generar casos en:
+
+- 🫀 **Médico-quirúrgico**: Deterioro cardiorrespiratorio, manejo postoperatorio
+- 👶 **Pediatría**: Crisis pediátricas, valoración infantil
+- 🤰 **Salud materna**: Complicaciones obstétricas, cuidado neonatal
+- 🧠 **Salud mental**: Crisis psiquiátricas, comunicación terapéutica
+- 🚑 **Atención de emergencia**: Trauma, situaciones críticas
+
+---
+
+## 🛠️ Estructura del Prompt
+
+El prompt utiliza un formato optimizado que incluye:
+
+1. **Situación**: Define el rol del educador clínico experto
+2. **Tarea**: Especifica la creación de simulaciones interactivas
+3. **Objetivo**: Desarrollar competencias de toma de decisiones
+4. **Conocimiento**: Contextualiza el nivel del estudiante
+5. **Instrucciones**: Pasos detallados para la simulación y debriefing
+6. **Parámetros técnicos**: Configuración óptima de IA
+
+---
+
+## 📖 Ejemplo de uso
+```
+ESTUDIANTE: Estoy listo para comenzar. Me gustaría practicar 
+un caso de deterioro respiratorio.
+
+CLAUDE: Excelente elección. Antes de comenzar, cuéntame:
+- ¿Estás en segundo año de enfermería?
+- ¿Cuál es tu objetivo específico para esta sesión?
+- ¿Has tenido experiencia previa con pacientes respiratorios?
+
+[La simulación continúa de forma interactiva...]
+```
+
+---
+
+## 🎯 Competencias desarrolladas
+
+Este simulador ayuda a desarrollar:
+
+| Competencia | Descripción |
+|------------|-------------|
+| 🔍 **Evaluación sistemática** | Valoración cefalocaudal y enfocada |
+| 📊 **Interpretación de datos** | Signos vitales, laboratorios, tendencias |
+| 🎯 **Priorización** | Marcos ABC, Maslow, urgente vs importante |
+| 💊 **Administración segura** | Farmacología, controles de seguridad |
+| 💬 **Comunicación efectiva** | SBAR, pacientes, familias, equipo |
+| 🚨 **Reconocimiento precoz** | Deterioro clínico, escalada apropiada |
+| 🧠 **Pensamiento crítico** | Razonamiento clínico, toma de decisiones |
+
+---
+
+## 🔧 Parámetros técnicos
+
+Para resultados óptimos, configura:
+```yaml
+Temperature: 0.5    # Mayor consistencia y predictibilidad
+Top P: 0.85         # Balance creatividad-coherencia
+Top K: 40           # Variedad controlada de respuestas
+```
+
+Estos parámetros están optimizados para contextos educativos donde la **coherencia clínica** es fundamental.
+
+---
+
+## 📝 Metodología pedagógica
+
+El prompt implementa metodologías probadas:
+
+- **PEARLS** (Promoting Excellence and Reflective Learning in Simulation)
+- **Advocacy-Inquiry** (Cuestionamiento socrático)
+- **Debriefing estructurado** en 5 fases
+- **Adaptación dinámica** de dificultad
+- **Seguridad psicológica** para el aprendizaje
+
+---
+
+## ⚠️ Limitaciones importantes
+
+Este simulador es una **herramienta educativa**:
+
+- ❌ NO sustituye la supervisión clínica real
+- ❌ NO proporciona asesoramiento médico para pacientes reales
+- ❌ NO reemplaza las prácticas presenciales
+- ✅ SÍ complementa la formación teórica y práctica
+- ✅ SÍ proporciona práctica segura adicional
+
+---
+
+## 🤝 Contribuciones
+
+¡Las contribuciones son bienvenidas! Si eres docente de enfermería y tienes sugerencias:
+
+1. Haz un Fork del proyecto
+2. Crea una rama para tu mejora (`git checkout -b mejora/nueva-funcionalidad`)
+3. Commit tus cambios (`git commit -m 'Añadir nueva funcionalidad'`)
+4. Push a la rama (`git push origin mejora/nueva-funcionalidad`)
+5. Abre un Pull Request
+
+---
+
+## 📄 Licencia
+
+Este proyecto está bajo la Licencia MIT. Consulta el archivo [LICENSE](LICENSE) para más detalles.
+
+---
+
+## 👥 Autores
+
+**Proyecto desarrollado para curso de Inteligencia Artificial Avanzada**
+
+- Diseño pedagógico basado en formato C.R.A.F.T.
+- Optimización con Prompt Cowboy
+- Implementación para Claude AI
+
+---
+
+## 📞 Contacto y soporte
+
+¿Preguntas o sugerencias?
+
+- 📧 Email: [tu-email@universidad.edu]
+- 💬 Issues: [GitHub Issues](../../issues)
+- 📚 Documentación: [Wiki del proyecto](../../wiki)
+
+---
+
+## 🙏 Agradecimientos
+
+- Comunidad de educadores en enfermería
+- Anthropic por Claude AI
+- Prompt Cowboy por metodología de optimización
+- Estudiantes de enfermería que inspiran este proyecto
+
+---
+
+## 📊 Estadísticas del proyecto
+
+![GitHub stars](https://img.shields.io/github/stars/usuario/simulador-clinico-enfermeria?style=social)
+![GitHub forks](https://img.shields.io/github/forks/usuario/simulador-clinico-enfermeria?style=social)
+![GitHub watchers](https://img.shields.io/github/watchers/usuario/simulador-clinico-enfermeria?style=social)
+
+---
+
+## 🔄 Roadmap futuro
+
+- [ ] Versión para estudiantes de 3º y 4º año
+- [ ] Casos clínicos multiprofesionales
+- [ ] Integración con sistemas de gestión de aprendizaje (LMS)
+- [ ] Rúbricas de evaluación automatizadas
+- [ ] Versiones en otros idiomas
+- [ ] Especialización por áreas (UCI, Quirófano, Urgencias)
+
+---
+
+<div align="center">
+
+**⭐ Si este proyecto te resulta útil, ¡dale una estrella! ⭐**
+
+Hecho con ❤️ para la educación en enfermería
+
+</div>
